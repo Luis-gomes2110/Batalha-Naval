@@ -1,0 +1,17 @@
+BATALHA NAVAL - Java (Swing + JOptionPane)
+
+COMO RODAR NO VS CODE
+1. Instale o "Extension Pack for Java" e tenha o JDK 17+ instalado.
+2. File > Open Folder... e abra a pasta BatalhaNaval (a que contem "src" e "imagens").
+3. Abra src/Principal.java e clique em "Run" acima do metodo main.
+   IMPORTANTE: abra a pasta BatalhaNaval inteira, senao as imagens (pasta "imagens") nao sao encontradas.
+
+PELO TERMINAL (dentro da pasta BatalhaNaval)
+   javac -encoding UTF-8 -d bin src/*.java
+   java -cp bin Principal
+
+ARQUIVOS
+ Principal.java  - escolha da dificuldade (JOptionPane) e inicio do jogo
+ Embarcacao.java - uma embarcacao (nome, tamanho, acertos, posicoes)
+ Tabuleiro.java  - matriz, sorteio aleatorio das embarcacoes, tiros e vitoria/derrota
+ TelaJogo.java   - janela com a grade de botoes/imagens e contador de tiros
